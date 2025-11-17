@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="geminiLITE.MainPage"
+             BackgroundColor="#F7F9FC">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="30"
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+
+            <Label 
+                Text="Cześć, Marcin"
+                FontSize="32"
+                FontAttributes="Bold"
+                TextColor="#3B82F6"
+                HorizontalOptions="Center" />
+
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="22"
+                HasShadow="True"
+                WidthRequest="600"
+                Padding="20">
+
+                <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+
+                    <Image Source="search.webp" WidthRequest="24" HeightRequest="24"/>
+
+                    <Entry
+                        x:Name="PromptEntry"
+                        Placeholder="Zapytaj Gemini"
+                        FontSize="18"
+                        HorizontalOptions="FillAndExpand"/>
+
+                    <Image Source="https://imgs.search.brave.com/lnQBLPGwHZe4XmuT2i-iDDK_4xyjteMpS8cUYS-vBqI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTE1/NDE2OTk4Ny9wbC93/ZWt0b3IvaWtvbmEt/bWlrcm9mb251LXdl/a3Rvci1nJUM1JTgy/byVDNSU5Qm5pa2Et/em5hay1kJUM1JUJB/d2klQzQlOTlrb3d5/LWl6b2xvd2FueS1u/YS1iaWElQzUlODJ5/bS10bGUtcHJvc3Rh/LWlsdXN0cmFjamEt/ZGxhLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1LQkFoUzdD/dWFEdUZoSlNrWksz/bGpUTmE4OHotdWFy/ZkUtZ0FfN3JXZEVv/PQ" WidthRequest="24" HeightRequest="24"/>
+
+                </HorizontalStackLayout>
+
+            </Frame>
+
+            <Frame
+                BackgroundColor="#E7EEF7"
+                CornerRadius="12"
+                Padding="16">
+
+                <Label
+                    Text="To uproszczona wersja ekranu Gemini. Wpisz dowolne zapytanie. To jedynie wersja demonstracyjna."
+                    TextColor="#444"
+                    FontSize="14"/>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
